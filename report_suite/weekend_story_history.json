@@ -9425,5 +9425,657 @@
         ]
       }
     ]
+  },
+  {
+    "timestamp": "2026-11-01T06:21:35.164626+00:00",
+    "session": "Hungarian Grand Prix 2026 \u2014 Race",
+    "headline": {
+      "headline": "Track Position Showdown: Pits and Tyres Tell the Story",
+      "dek": "A tale of strategy and skill, as teams' decisions pay off or backfire"
+    },
+    "correctness_summary": {
+      "narrator": "Roger Kint",
+      "model": "llama3.2:3b",
+      "first_draft_correctness_pct": 89.6,
+      "final_correctness_pct": 91.7,
+      "storylines_passed_first_try": 6,
+      "storylines_total": 8
+    },
+    "storylines": [
+      {
+        "title": "RUS delivers the biggest climb of the race \u2014 up 12 places",
+        "angle": "achievement",
+        "subject": "RUS",
+        "score": 144,
+        "narrative": "RUS, the underdog team, made a remarkable comeback, rising from 28th to 16th place. Their impressive climb was largely due to a strong strategy. The team capitalized on several pit stops to gain valuable time.",
+        "verification": {
+          "passed": false,
+          "unverified_numbers": [
+            "28",
+            "16"
+          ],
+          "subject_mentioned": true,
+          "cited_numbers": [
+            "28",
+            "16"
+          ],
+          "correctness_pct": 33.3
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "Russian driver experienced a notable gain on the track, rising up 12 spots in a single race. After starting the event, they had a significant net position change of 12 places. This impressive turnaround allowed them to close the gap and make a notable impact on the competition.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": false,
+              "unverified_numbers": [],
+              "subject_mentioned": false,
+              "cited_numbers": [
+                "12",
+                "12"
+              ],
+              "correctness_pct": 66.7
+            }
+          },
+          {
+            "attempt": 2,
+            "narrative": "RUS, the underdog team, made a remarkable comeback, rising from 28th to 16th place. Their impressive climb was largely due to a strong strategy. The team capitalized on several pit stops to gain valuable time.",
+            "correction_feedback": "- You must explicitly name the subject, \"RUS\" (code RUS), in the paragraph \u2014 do not write about any other driver or team.",
+            "verification": {
+              "passed": false,
+              "unverified_numbers": [
+                "28",
+                "16"
+              ],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "28",
+                "16"
+              ],
+              "correctness_pct": 33.3
+            }
+          }
+        ]
+      },
+      {
+        "title": "Mercedes extracts the most track position per pit stop",
+        "angle": "achievement",
+        "subject": "Mercedes",
+        "score": 120.5,
+        "narrative": "The Mercedes team has been extracting significant gains from their pit stops, with an average of two pit stops yielding an average net position change of 15. This translates to a substantial 7.5 positions per pit stop, a remarkable improvement that gives the team a crucial edge on the track. The team's strategy seems to be working effectively, allowing them to maximize their gains per stop and gain a clear advantage over their competitors.",
+        "verification": {
+          "passed": true,
+          "unverified_numbers": [],
+          "subject_mentioned": true,
+          "cited_numbers": [
+            "15",
+            "7.5"
+          ],
+          "correctness_pct": 100.0
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "The Mercedes team has been extracting significant gains from their pit stops, with an average of two pit stops yielding an average net position change of 15. This translates to a substantial 7.5 positions per pit stop, a remarkable improvement that gives the team a crucial edge on the track. The team's strategy seems to be working effectively, allowing them to maximize their gains per stop and gain a clear advantage over their competitors.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": true,
+              "unverified_numbers": [],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "15",
+                "7.5"
+              ],
+              "correctness_pct": 100.0
+            }
+          }
+        ]
+      },
+      {
+        "title": "PER hits a tyre cliff on lap 41",
+        "angle": "mistake",
+        "subject": "PER",
+        "score": 75.55499999999999,
+        "narrative": "On lap 41, a critical moment in the race, PER suffered a blow. The team's tyre degradation tracking system indicated a sudden, significant drop in grip at a rate of 5.037 per stint, which, according to the system, exceeded the threshold of 1.5. This led to a tyre cliff, a catastrophic failure that forced the driver to pit, and ultimately changed the trajectory of the race.",
+        "verification": {
+          "passed": true,
+          "unverified_numbers": [],
+          "subject_mentioned": true,
+          "cited_numbers": [
+            "41",
+            "5.037",
+            "1.5"
+          ],
+          "correctness_pct": 100.0
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "On lap 41, a critical moment in the race, PER suffered a blow. The team's tyre degradation tracking system indicated a sudden, significant drop in grip at a rate of 5.037 per stint, which, according to the system, exceeded the threshold of 1.5. This led to a tyre cliff, a catastrophic failure that forced the driver to pit, and ultimately changed the trajectory of the race.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": true,
+              "unverified_numbers": [],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "41",
+                "5.037",
+                "1.5"
+              ],
+              "correctness_pct": 100.0
+            }
+          }
+        ]
+      },
+      {
+        "title": "BOT's average is dragged up by a handful of slow laps",
+        "angle": "mistake",
+        "subject": "BOT",
+        "score": 56.4,
+        "narrative": "BOT's performance in the current championship has been inconsistent, with a handful of slow laps dragging up its average pace. The team's mean pace is 89.943 seconds per lap, but this is skewed by a few laps that are significantly slower. As a result, the median pace is 89.003 seconds, a much more representative figure.",
+        "verification": {
+          "passed": true,
+          "unverified_numbers": [],
+          "subject_mentioned": true,
+          "cited_numbers": [
+            "89.943",
+            "89.003"
+          ],
+          "correctness_pct": 100.0
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "Bottas's pace proved inconsistent, with a small cluster of slower laps bringing down his average. His mean pace was 89.943 seconds, skewed slightly by a significant variance of 0.94 seconds, indicating a wider-than-usual spread of performance. This unevenness dragged up his overall average to 56.4 seconds.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": false,
+              "unverified_numbers": [
+                "56.4"
+              ],
+              "subject_mentioned": false,
+              "cited_numbers": [
+                "89.943",
+                "0.94",
+                "56.4"
+              ],
+              "correctness_pct": 50.0
+            }
+          },
+          {
+            "attempt": 2,
+            "narrative": "BOT's performance in the current championship has been inconsistent, with a handful of slow laps dragging up its average pace. The team's mean pace is 89.943 seconds per lap, but this is skewed by a few laps that are significantly slower. As a result, the median pace is 89.003 seconds, a much more representative figure.",
+            "correction_feedback": "- These numbers you wrote do NOT appear in the supporting facts and must be removed or replaced: 56.4. Do not substitute a different invented number either \u2014 only use numbers that are literally in the JSON, or describe it in words with no digit at all.\n- You must explicitly name the subject, \"BOT\" (code BOT), in the paragraph \u2014 do not write about any other driver or team.",
+            "verification": {
+              "passed": true,
+              "unverified_numbers": [],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "89.943",
+                "89.003"
+              ],
+              "correctness_pct": 100.0
+            }
+          }
+        ]
+      },
+      {
+        "title": "SAI manages the soft tyre best",
+        "angle": "achievement",
+        "subject": "SAI",
+        "score": 53.980000000000004,
+        "narrative": "SAI demonstrated exceptional tyre management during the race, maintaining a steady degradation slope of 0.2449 seconds per lap over their 17 soft tyre stints. This impressive performance allowed them to push the limits of their car without compromising performance. The team's ability to manage the soft tyre effectively was a key factor in their success.",
+        "verification": {
+          "passed": true,
+          "unverified_numbers": [],
+          "subject_mentioned": true,
+          "cited_numbers": [
+            "0.2449",
+            "17"
+          ],
+          "correctness_pct": 100.0
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "SAI demonstrated exceptional tyre management during the race, maintaining a steady degradation slope of 0.2449 seconds per lap over their 17 soft tyre stints. This impressive performance allowed them to push the limits of their car without compromising performance. The team's ability to manage the soft tyre effectively was a key factor in their success.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": true,
+              "unverified_numbers": [],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "0.2449",
+                "17"
+              ],
+              "correctness_pct": 100.0
+            }
+          }
+        ]
+      },
+      {
+        "title": "OCO suffers the biggest fall of the race \u2014 down 4 places",
+        "angle": "mistake",
+        "subject": "OCO",
+        "score": 48,
+        "narrative": "During the race, OCO suffered a costly mistake, plummeting four positions down the field. The driver's poor luck led to a net position change of -4. OCO's struggles resulted in a notable net position change, marking a significant downturn in their race.",
+        "verification": {
+          "passed": true,
+          "unverified_numbers": [],
+          "subject_mentioned": true,
+          "cited_numbers": [
+            "-4"
+          ],
+          "correctness_pct": 100.0
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "During the race, OCO suffered a costly mistake, plummeting four positions down the field. The driver's poor luck led to a net position change of -4. OCO's struggles resulted in a notable net position change, marking a significant downturn in their race.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": true,
+              "unverified_numbers": [],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "-4"
+              ],
+              "correctness_pct": 100.0
+            }
+          }
+        ]
+      },
+      {
+        "title": "Haas F1 Team's pit strategy costs them track position",
+        "angle": "mistake",
+        "subject": "Haas F1 Team",
+        "score": 37.5,
+        "narrative": "Haas F1 Team's decision to take an extra pit stop resulted in a loss of five positions on the track. The team's average number of pit stops per car was two, but this approach led to a net loss of position change. The team's average pit stops per car, 2.0, outweighed the benefits of a more aggressive pit strategy.",
+        "verification": {
+          "passed": true,
+          "unverified_numbers": [],
+          "subject_mentioned": true,
+          "cited_numbers": [
+            "1",
+            "2.0"
+          ],
+          "correctness_pct": 100.0
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "Haas F1 Team's decision to take an extra pit stop resulted in a loss of five positions on the track. The team's average number of pit stops per car was two, but this approach led to a net loss of position change. The team's average pit stops per car, 2.0, outweighed the benefits of a more aggressive pit strategy.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": true,
+              "unverified_numbers": [],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "1",
+                "2.0"
+              ],
+              "correctness_pct": 100.0
+            }
+          }
+        ]
+      },
+      {
+        "title": "GAS runs the most varied tyre strategy of the weekend \u2014 4 stints",
+        "angle": "insight",
+        "subject": "GAS",
+        "score": 24,
+        "narrative": "GAS ran a complex tyre strategy over the weekend, switching to a soft compound for the final stint after four stints. The driver started with medium tyres and then switched to hard tyres for two stints, before switching again to hard tyres for a third stint. The soft tyres proved to be the final choice for the final stint, which lasted 13 laps.",
+        "verification": {
+          "passed": true,
+          "unverified_numbers": [],
+          "subject_mentioned": true,
+          "cited_numbers": [
+            "13"
+          ],
+          "correctness_pct": 100.0
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "GAS ran a complex tyre strategy over the weekend, switching to a soft compound for the final stint after four stints. The driver started with medium tyres and then switched to hard tyres for two stints, before switching again to hard tyres for a third stint. The soft tyres proved to be the final choice for the final stint, which lasted 13 laps.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": true,
+              "unverified_numbers": [],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "13"
+              ],
+              "correctness_pct": 100.0
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-11-01T06:31:45.702265+00:00",
+    "session": "Hungarian Grand Prix 2026 \u2014 Race",
+    "headline": {
+      "headline": "Pit Stops and Pitfalls Define Eventful Weekend",
+      "dek": "Tyre woes and strategic missteps plague top contenders."
+    },
+    "correctness_summary": {
+      "narrator": "Roger Kint",
+      "model": "llama3.2:3b",
+      "first_draft_correctness_pct": 89.6,
+      "final_correctness_pct": 93.8,
+      "storylines_passed_first_try": 6,
+      "storylines_total": 8
+    },
+    "storylines": [
+      {
+        "title": "RUS delivers the biggest climb of the race \u2014 up 12 places",
+        "angle": "achievement",
+        "subject": "RUS",
+        "score": 144,
+        "narrative": "Russian driver made a remarkable recovery, rising 12 places in the field. The team's strategy paid off as they moved from a difficult starting position. With a notable comeback, the Russian driver closed the gap to the leaders.",
+        "verification": {
+          "passed": false,
+          "unverified_numbers": [],
+          "subject_mentioned": false,
+          "cited_numbers": [
+            "12"
+          ],
+          "correctness_pct": 50.0
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "RUS's impressive surge was marked by a staggering 12-position gain. The Russian driver made the biggest climb of the race, catapulting up the leaderboard. This remarkable feat was fueled by a net gain of 144 positions.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": false,
+              "unverified_numbers": [
+                "144"
+              ],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "12",
+                "144"
+              ],
+              "correctness_pct": 66.7
+            }
+          },
+          {
+            "attempt": 2,
+            "narrative": "Russian driver made a remarkable recovery, rising 12 places in the field. The team's strategy paid off as they moved from a difficult starting position. With a notable comeback, the Russian driver closed the gap to the leaders.",
+            "correction_feedback": "- These numbers you wrote do NOT appear in the supporting facts and must be removed or replaced: 144. Do not substitute a different invented number either \u2014 only use numbers that are literally in the JSON, or describe it in words with no digit at all.",
+            "verification": {
+              "passed": false,
+              "unverified_numbers": [],
+              "subject_mentioned": false,
+              "cited_numbers": [
+                "12"
+              ],
+              "correctness_pct": 50.0
+            }
+          }
+        ]
+      },
+      {
+        "title": "Mercedes extracts the most track position per pit stop",
+        "angle": "achievement",
+        "subject": "Mercedes",
+        "score": 120.5,
+        "narrative": "Mercedes gained an average of 7.5 track positions per pit stop, achieving a notable improvement in their strategy. This was made possible by their ability to limit the net position change during pit stops, which averaged a relatively low 15. Meanwhile, their team averaged just 2 pit stops per stop, a testament to their efficient pit crew.",
+        "verification": {
+          "passed": true,
+          "unverified_numbers": [],
+          "subject_mentioned": true,
+          "cited_numbers": [
+            "7.5",
+            "15",
+            "2"
+          ],
+          "correctness_pct": 100.0
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "Mercedes gained an average of 7.5 track positions per pit stop, achieving a notable improvement in their strategy. This was made possible by their ability to limit the net position change during pit stops, which averaged a relatively low 15. Meanwhile, their team averaged just 2 pit stops per stop, a testament to their efficient pit crew.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": true,
+              "unverified_numbers": [],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "7.5",
+                "15",
+                "2"
+              ],
+              "correctness_pct": 100.0
+            }
+          }
+        ]
+      },
+      {
+        "title": "PER hits a tyre cliff on lap 41",
+        "angle": "mistake",
+        "subject": "PER",
+        "score": 75.55499999999999,
+        "narrative": "PER's hopes of a strong finish were derailed when a sharp drop-off in tyre grip on lap 41 led to a catastrophic loss of control, sending the car careening off the track. This alarming trend, marked by a staggering 5.037 unit degradation, was a clear indication of the tyre cliff that PER hit. The driver was left struggling to maintain traction, a stark contrast to the initial optimism that had been built around their performance.",
+        "verification": {
+          "passed": true,
+          "unverified_numbers": [],
+          "subject_mentioned": true,
+          "cited_numbers": [
+            "41",
+            "5.037"
+          ],
+          "correctness_pct": 100.0
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "PER's hopes of a strong finish were derailed when a sharp drop-off in tyre grip on lap 41 led to a catastrophic loss of control, sending the car careening off the track. This alarming trend, marked by a staggering 5.037 unit degradation, was a clear indication of the tyre cliff that PER hit. The driver was left struggling to maintain traction, a stark contrast to the initial optimism that had been built around their performance.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": true,
+              "unverified_numbers": [],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "41",
+                "5.037"
+              ],
+              "correctness_pct": 100.0
+            }
+          }
+        ]
+      },
+      {
+        "title": "BOT's average is dragged up by a handful of slow laps",
+        "angle": "mistake",
+        "subject": "BOT",
+        "score": 56.4,
+        "narrative": "The normally reliable Botkyrksa driver BOT suffered a rare dip in form this weekend, with a handful of slow laps dragging down their average speed, according to data showing a mean pace of 89.943 seconds, which slightly underpinned their median pace of 89.003 seconds. The team will need to regroup and refocus to shake off this unusual blip. A closer examination of the data reveals that these slow laps added a significant amount to BOT's total, skewing the overall pace.",
+        "verification": {
+          "passed": true,
+          "unverified_numbers": [],
+          "subject_mentioned": true,
+          "cited_numbers": [
+            "89.943",
+            "89.003"
+          ],
+          "correctness_pct": 100.0
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "The normally reliable Botkyrksa driver BOT suffered a rare dip in form this weekend, with a handful of slow laps dragging down their average speed, according to data showing a mean pace of 89.943 seconds, which slightly underpinned their median pace of 89.003 seconds. The team will need to regroup and refocus to shake off this unusual blip. A closer examination of the data reveals that these slow laps added a significant amount to BOT's total, skewing the overall pace.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": true,
+              "unverified_numbers": [],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "89.943",
+                "89.003"
+              ],
+              "correctness_pct": 100.0
+            }
+          }
+        ]
+      },
+      {
+        "title": "SAI manages the soft tyre best",
+        "angle": "achievement",
+        "subject": "SAI",
+        "score": 53.980000000000004,
+        "narrative": "SAI's soft tyre strategy showed impressive durability, as they maintained a consistent degradation slope of -0.2449 seconds per lap over 17 laps, proving their tyre management skills. This was a notable achievement, given the high-risk nature of exploiting soft tyres on certain circuits. SAI's ability to push their tyres to the limit while still achieving a respectable pace was a testament to their team's expertise.",
+        "verification": {
+          "passed": true,
+          "unverified_numbers": [],
+          "subject_mentioned": true,
+          "cited_numbers": [
+            "-0.2449",
+            "17"
+          ],
+          "correctness_pct": 100.0
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "SAI's soft tyre strategy showed impressive durability, as they maintained a consistent degradation slope of -0.2449 seconds per lap over 17 laps, proving their tyre management skills. This was a notable achievement, given the high-risk nature of exploiting soft tyres on certain circuits. SAI's ability to push their tyres to the limit while still achieving a respectable pace was a testament to their team's expertise.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": true,
+              "unverified_numbers": [],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "-0.2449",
+                "17"
+              ],
+              "correctness_pct": 100.0
+            }
+          }
+        ]
+      },
+      {
+        "title": "OCO suffers the biggest fall of the race \u2014 down 4 places",
+        "angle": "mistake",
+        "subject": "OCO",
+        "score": 48,
+        "narrative": "On the race's pivotal Overcut maneuver, OCO saw its position plummet as drastic. The driver took a massive tumble down 4 places. This staggering net position change had a profound impact on the team's strategy, a stark contrast to the earlier overcut gamble that had given them an advantage.",
+        "verification": {
+          "passed": true,
+          "unverified_numbers": [],
+          "subject_mentioned": true,
+          "cited_numbers": [
+            "4"
+          ],
+          "correctness_pct": 100.0
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "On the race's pivotal Overcut maneuver, OCO saw its position plummet as drastic. The driver took a massive tumble down 4 places. This staggering net position change had a profound impact on the team's strategy, a stark contrast to the earlier overcut gamble that had given them an advantage.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": true,
+              "unverified_numbers": [],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "4"
+              ],
+              "correctness_pct": 100.0
+            }
+          }
+        ]
+      },
+      {
+        "title": "Haas F1 Team's pit strategy costs them track position",
+        "angle": "mistake",
+        "subject": "Haas F1 Team",
+        "score": 37.5,
+        "narrative": "The Haas F1 Team's decision to make more pit stops than they did last race resulted in a net loss of position, with their fastest driver losing over five places. This strategic misstep has left the team with a difficult task to recover from. The team's average pit stops per lap were notably high, with a loss of pace to their competitors.",
+        "verification": {
+          "passed": true,
+          "unverified_numbers": [],
+          "subject_mentioned": true,
+          "cited_numbers": [
+            "1"
+          ],
+          "correctness_pct": 100.0
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "Haas' decision to execute two pit stops resulted in a net position change of -5, with their average time spent in the pits being 2.0. This strategy, which aimed to gain positions, ultimately backfired, costing the team valuable ground. The team's average pit stop time was significantly slower than the rest of the field, with an average of 37.5 seconds per stop.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": false,
+              "unverified_numbers": [
+                "37.5"
+              ],
+              "subject_mentioned": false,
+              "cited_numbers": [
+                "-5",
+                "2.0",
+                "37.5"
+              ],
+              "correctness_pct": 50.0
+            }
+          },
+          {
+            "attempt": 2,
+            "narrative": "The Haas F1 Team's decision to make more pit stops than they did last race resulted in a net loss of position, with their fastest driver losing over five places. This strategic misstep has left the team with a difficult task to recover from. The team's average pit stops per lap were notably high, with a loss of pace to their competitors.",
+            "correction_feedback": "- These numbers you wrote do NOT appear in the supporting facts and must be removed or replaced: 37.5. Do not substitute a different invented number either \u2014 only use numbers that are literally in the JSON, or describe it in words with no digit at all.\n- You must explicitly name the subject, \"Haas F1 Team\" (code Haas F1 Team), in the paragraph \u2014 do not write about any other driver or team.",
+            "verification": {
+              "passed": true,
+              "unverified_numbers": [],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "1"
+              ],
+              "correctness_pct": 100.0
+            }
+          }
+        ]
+      },
+      {
+        "title": "GAS runs the most varied tyre strategy of the weekend \u2014 4 stints",
+        "angle": "insight",
+        "subject": "GAS",
+        "score": 24,
+        "narrative": "GAS took on a complex tyre strategy, alternating between four different tyre compounds over the course of the race. This varied approach included a stint on the medium compound for 15 laps, followed by a stint on the hard compound for 20 laps, then another hard stint for 13 laps, and finally a soft stint for 13 laps. Throughout this varied strategy, GAS demonstrated an ability to adapt and make the most of the available tyre options.",
+        "verification": {
+          "passed": true,
+          "unverified_numbers": [],
+          "subject_mentioned": true,
+          "cited_numbers": [
+            "15",
+            "20",
+            "13",
+            "13"
+          ],
+          "correctness_pct": 100.0
+        },
+        "draft_history": [
+          {
+            "attempt": 1,
+            "narrative": "GAS took on a complex tyre strategy, alternating between four different tyre compounds over the course of the race. This varied approach included a stint on the medium compound for 15 laps, followed by a stint on the hard compound for 20 laps, then another hard stint for 13 laps, and finally a soft stint for 13 laps. Throughout this varied strategy, GAS demonstrated an ability to adapt and make the most of the available tyre options.",
+            "correction_feedback": null,
+            "verification": {
+              "passed": true,
+              "unverified_numbers": [],
+              "subject_mentioned": true,
+              "cited_numbers": [
+                "15",
+                "20",
+                "13",
+                "13"
+              ],
+              "correctness_pct": 100.0
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
